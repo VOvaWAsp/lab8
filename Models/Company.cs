@@ -1,12 +1,15 @@
-namespace EmploymentCenter.Models
+namespace EmploymentCenter.Domain
 {
     public class Company
     {
         public int Id { get; set; }
-        public string Name { get; set; }
-        public string ContactPersonLastName { get; set; }
-        public string ContactPersonFirstName { get; set; }
 
-        public override string ToString() => $"ID:{Id} | Компанія: {Name} (Контакт: {ContactPersonLastName})";
+        public string CompanyName { get; set; } = string.Empty;
+
+        public string FirstName { get; set; } = string.Empty;
+
+        public string LastName { get; set; } = string.Empty;
+
+        public override string ToString() => $"ID:{Id} | Компанія: {CompanyName} (Контакт: {LastName} {FirstName})";
     }
 }

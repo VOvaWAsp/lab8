@@ -1,11 +1,8 @@
-namespace EmploymentCenter.Models
+namespace EmploymentCenter.Domain
 {
-    public class Unemployed
+    public class Unemployed : Person
     {
-        public int Id { get; set; }
-        public string FirstName { get; set; }
-        public string LastName { get; set; }
-        public string Specialization { get; set; }
+        public string Specialization { get; set; } = string.Empty;
 
         public override string ToString() => $"ID:{Id} | {LastName} {FirstName} - {Specialization}";
     }
